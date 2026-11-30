@@ -45,6 +45,9 @@ Here are the details:
 * 4K HDR 43" Sony TV with 5.1 Dolby Surround Sound system, able to stream films/TV from the Plex server.
 * 2x JetKVM IP devices attached to the key servers.
 * A secured dedicated backup server running 24/7 with a ZFS partition that constantly mirrors the borg backup repos from the main server.
+* 2x Proxmox VA servers able to host numerous Linux VMs.
+* 4x Powerline adaptors establishing network connections between my living room, my bedroom, and the kitchen, where various networked hardware devices need to live.
+
 
 {{< figure
     src="wifi7.png"
@@ -54,7 +57,6 @@ Here are the details:
 
 
 ### Network services run:
-
 
 * A home intranet page that is accessible externally via the internet, although it is secured.
 * HomeAssistant that controls smart home IoT devices, with a IP to ZigBee adaptor. We have two 'always-on' HomeAssistant dashboards running on computer monitors - one in the living room, and one in my office.
