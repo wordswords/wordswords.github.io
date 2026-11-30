@@ -2,4 +2,24 @@
 * Deployed to wordswords.github.io via github actions
 * Uses [Hugo](https://en.wikipedia.org/wiki/Hugo_(software)) and my customised Hugo theme [PaperMod-dpc](https://github.com/wordswords/PaperMod-dpc.git) based off PaperMod.
 
+## Generate favicon assets
+
+Install ImageMagick and Potrace (`sudo apt install imagemagick potrace` on
+Debian/Ubuntu, or `brew install imagemagick potrace` on macOS), then run from
+the repository root:
+
+```bash
+./hugo-site/generate-favicons.sh hugo-site/static/favicon.ico
+```
+
+This generates the 16×16 and 32×32 PNG favicons, a 180×180 Apple touch icon,
+and a monochrome Safari pinned-tab SVG in `hugo-site/static/`. The largest
+image in the ICO is used; the original ICO is unchanged. Existing generated
+icons are overwritten. Supply a second argument to choose another output
+directory.
+
+The Safari SVG traces dark regions after flattening transparency onto white;
+check its appearance for your artwork. Enlarging a small ICO for the Apple
+icon cannot recover detail from the original logo.
+
 
