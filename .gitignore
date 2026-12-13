@@ -1,4 +1,5 @@
 hugo-site/public/**
+hugo-site/static/git_hashes.json
 default-post-template.md
 github-repo.sh
 new-post.zsh
