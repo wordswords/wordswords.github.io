@@ -2,6 +2,13 @@
 * Deployed to wordswords.github.io via github actions
 * Uses [Hugo](https://en.wikipedia.org/wiki/Hugo_(software)) and my customised Hugo theme [PaperMod-dpc](https://github.com/wordswords/PaperMod-dpc.git) based off PaperMod.
 
+## Git hashes in the footer
+
+The site, theme, and buildscripts commit hashes shown in the footer are
+calculated at deploy time by `.github/workflows/hugo.yml`, which writes
+`hugo-site/static/git_hashes.json` before running the Hugo build. The generated
+file is not committed.
+
 ## Generate favicon assets
 
 Install ImageMagick and Potrace (`sudo apt install imagemagick potrace` on
