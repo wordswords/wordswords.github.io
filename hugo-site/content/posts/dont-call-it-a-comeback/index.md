@@ -12,9 +12,9 @@ author: David Craddock
     caption="The flyer :)"
 >}}
 
-I was recently lucky enough to play a rock and metal DJ set on my friend Mark Chalmers's Heavy Resistance Twitch stream.
+I was recently lucky enough to play a rock and metal DJ set on my friend Mark Chalmers's [Heavy Resistance Twitch.tv](https://twitch.tv/heavyresisteanceabz) stream.
 
-Mark runs a rock and metal night in Aberdeen called 'Heavy Resistance' and this Twitch.tv stream emerged out of lockdown as a compliment to that.
+Mark runs a [rock and metal night in Aberdeen called 'Heavy Resistance'](https://www.instagram.com/heavyresistanceabz/) and this sister Twitch.tv stream emerged out of lockdown as a compliment to the in-person night.
 
 I was very grateful to have the opportunity to 'dust off' the Fred Durst NY Yankee's red cap, and play a nu-metal set straight from the 90s!
 
