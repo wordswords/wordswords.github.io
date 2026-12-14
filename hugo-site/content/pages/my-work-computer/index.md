@@ -68,6 +68,8 @@ I run Windows 11 on this, and use Ubuntu Linux WSL2 with a Kali Linux virtual ma
 - Brother Brother HL-L2400DWE Mono Laser Printer - prints on both sides, low maintenance cost
 - Flatbed scanner
 - Fellowes Powershred 12C P4 Cross Cut Home & Home Office Shredder - 11 Sheet, 19 Litre Bin × 1
+- Ricoh/Fujitsu SP-1120N A4 Fast Document scanner - for scanning large numbers of documents
+- 3 recycling bins for the office, one for general waste, one for bottles and cans, and one for cardboard and paper
 - Pomodoro timer
 - Fountain pen
 
