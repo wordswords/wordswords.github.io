@@ -9,6 +9,17 @@ calculated at deploy time by `.github/workflows/hugo.yml`, which writes
 `hugo-site/static/git_hashes.json` before running the Hugo build. The generated
 file is not committed.
 
+Each entry also records the branch the commit belongs to (`main`), because a
+commit hash does not encode one. The branch is resolved by
+`hugo-site/buildscripts/generate-git-hashes.sh`: on a normal checkout it is the
+checked-out branch; for the submodules, which `actions/checkout` leaves in
+detached HEAD, it is the branch containing the commit, preferring the
+repository's default branch and then `main`/`master`. The field is empty when no
+branch contains the commit, and the footer then shows just the hash and tag.
+
+The footer links each hash to its commit (`/commit/<sha>`) and each branch name
+to that branch (`/tree/<branch>`).
+
 ## Generate favicon assets
 
 Install ImageMagick and Potrace (`sudo apt install imagemagick potrace` on

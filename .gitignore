@@ -6,3 +6,4 @@ new-post.zsh
 publish-post.zsh
 test-blog.zsh
 .aider*
+hugo-site/static/github-repo.json
