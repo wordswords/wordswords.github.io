@@ -13,6 +13,10 @@ url: /my-bike/
 
 I have two electric cargo bikes, both fully road-legal.
 
+## Strava Tracker of trips I've taken lately
+
+<iframe height='454' width='300' frameborder='0' allowtransparency='true' scrolling='no' src='https://www.strava.com/athletes/28235527/latest-rides/ab29994169b04111268e7a80e31a74d9630acd54'></iframe>
+
 ## Tern Quick Haul Long D9 (longtail)
 
 I use this as a bike as a general-purpose car replacement, as well as volunteering and long-distance cycle challenges and trips. It has a maximum average power-assisted range of 60 miles on a single charge, assuming the lowest power-assist setting, up to 20 miles per charge for the highest power-assist setting.
@@ -23,7 +27,6 @@ This necessitates a lot of investment and planning put into the configuration an
 
 I have configured it so that I can move large objects and cargo similar to a small car, and cycle and navigate safely and comfortably in all weathers, as well as use it as an exercise machine to keep fit and lose weight.
 
-<iframe height='454' width='300' frameborder='0' allowtransparency='true' scrolling='no' src='https://www.strava.com/athletes/28235527/latest-rides/ab29994169b04111268e7a80e31a74d9630acd54'></iframe>
 
 {{< figure
     src="bikeontrain.png"
