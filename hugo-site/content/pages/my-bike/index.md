@@ -45,23 +45,6 @@ I have configured it so that I can move large objects and cargo similar to a sma
 - Shimano B05S Disc Brake Pads and Spring Steel Backed Resin (MPQ25)
 - Burgtec Penthouse MK5 Flat Steel Mountain bike Pedals Burgtec Black
 
-## Tern Quick Haul D9 (NOT longtail)
-
-I have the smaller sister bike to the 'big brother' longtail Tern Quick Haul Long above.
-
-This is more useful as a general-purpose bike, not for hauling cargo. It has a weight limit of 150kg compared to the longtail's 190kg.
-
-It is much lighter and easier to manoeuvre and less likely to be restricted when using on trains!
-
-It also has a slightly longer range due to the weight. Both batteries are interchangeable so I often take both with me on long journeys.
-
-{{< figure
-    src="quickhauld9.jpg"
-    alt="My Tern Quick Haul D9 ebike, smaller than the longtail big brother Tern Quick Haul Long D9."
-    caption="My Tern Quick Haul D9."
->}}
-
-
 ### Trailer Gear
 
 - Burley Bike Trailer - Flatbed Cargo Bike Trailer that can be folded up
@@ -83,6 +66,23 @@ It also has a slightly longer range due to the weight. Both batteries are interc
 - Lots of cargo ties for securing cargo while hauling
 - Tern extended stability cargo kickstand
 - Burley Bike Trailer Cargo Bungee Net
+
+## Tern Quick Haul D9 (NOT longtail)
+
+I have the smaller sister bike to the 'big brother' longtail Tern Quick Haul Long above.
+
+This is more useful as a general-purpose bike, not for hauling cargo. It has a weight limit of 150kg compared to the longtail's 190kg.
+
+It is much lighter and easier to manoeuvre and less likely to be restricted when using on trains!
+
+It also has a slightly longer range due to the weight. Both batteries are interchangeable so I often take both with me on long journeys.
+
+{{< figure
+    src="quickhauld9.jpg"
+    alt="My Tern Quick Haul D9 ebike, smaller than the longtail big brother Tern Quick Haul Long D9."
+    caption="My Tern Quick Haul D9."
+>}}
+
 
 ## General Accessories shared between Bikes
 
