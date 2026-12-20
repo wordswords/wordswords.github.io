@@ -11,6 +11,10 @@ url: /my-bike/
     caption="My electric cargo bike."
 >}}
 
+I have two electric cargo bikes, both fully road-legal.
+
+## Tern Quick Haul Long D9 (longtail)
+
 I use this as a bike as a general-purpose car replacement, as well as volunteering and long-distance cycle challenges and trips. It has a maximum average power-assisted range of 60 miles on a single charge, assuming the lowest power-assist setting, up to 20 miles per charge for the highest power-assist setting.
 
 Unlike most people who buy 'car-replacement' bikes, I ACTUALLY use this as a car replacement. As in, I don't own a car. In the country.
@@ -41,13 +45,24 @@ I have configured it so that I can move large objects and cargo similar to a sma
 - Shimano B05S Disc Brake Pads and Spring Steel Backed Resin (MPQ25)
 - Burgtec Penthouse MK5 Flat Steel Mountain bike Pedals Burgtec Black
 
-## Helmet Gear
+## Tern Quick Haul D9 (NOT longtail)
 
-- Rockbros rechargeable e-bike helmet with built-in (powerful) LED front light with up and down action so not to blind drivers, and rear and side lights
-- TECHALOGIC DC-1. Dual Lens Helmet mounted Camera for recording cycle incidents - records both the front and back
-- Flare RT rear ANT+ smart light mounted on rear of helmet
+I have the smaller sister bike to the 'big brother' longtail Tern Quick Haul Long above.
 
-## Trailer Gear
+This is more useful as a general-purpose bike, not for hauling cargo. It has a weight limit of 150kg compared to the longtail's 190kg.
+
+It is much lighter and easier to manoeuvre and less likely to be restricted when using on trains!
+
+It also has a slightly longer range due to the weight. Both batteries are interchangeable so I often take both with me on long journeys.
+
+{{< figure
+    src="quickhauld9.jpg"
+    alt="My Tern Quick Haul D9 ebike, smaller than the longtail big brother Tern Quick Haul Long D9."
+    caption="My Tern Quick Haul D9."
+>}}
+
+
+### Trailer Gear
 
 - Burley Bike Trailer - Flatbed Cargo Bike Trailer that can be folded up
 - Flag for visibility
@@ -60,8 +75,7 @@ I have configured it so that I can move large objects and cargo similar to a sma
     caption="My cargo bike and trailer."
 >}}
 
-
-## Cargo/Hauling Gear
+### Cargo/Hauling Gear
 
 - 2x 51 litre Tern panniers with supportive Tern cargo deck frame, cable tied in
 - Tern cargo tray
@@ -70,7 +84,16 @@ I have configured it so that I can move large objects and cargo similar to a sma
 - Tern extended stability cargo kickstand
 - Burley Bike Trailer Cargo Bungee Net
 
-## Electronic gear linked to cycle computer
+## General Accessories shared between Bikes
+
+
+### Helmet Gear
+
+- Rockbros rechargeable e-bike helmet with built-in (powerful) LED front light with up and down action so not to blind drivers, and rear and side lights
+- TECHALOGIC DC-1. Dual Lens Helmet mounted Camera for recording cycle incidents - records both the front and back
+- Flare RT rear ANT+ smart light mounted on rear of helmet
+
+### Electronic gear linked to cycle computer
 
 - KAROO Hammerhead Cycle Computer
 - ANT+ Polar H10 Heart Rate Monitor – ANT Plus, Bluetooth - Waterproof HR Sensor with Chest Strap
@@ -78,23 +101,8 @@ I have configured it so that I can move large objects and cargo similar to a sma
 - SHOKZ OpenRun Bone Conduction Headphones, Open-Ear Bluetooth Sports Earphones with Mic, IP67 Waterproof Wireless Headset for Running and Workout, 8H Playtime, USB-C - Black, Sport headband
 - ANT+ bike lights - Trek Ion Pro RT mounted on front bar and Flare RT on rear of helmet
 
-## Software Used
 
-- [Strava](https://www.strava.com/)
-- [Komoot](https://www.komoot.com/)
-- [Hammerhead Karoo Web interface](https://www.hammerhead.io/)
-
-I use Komoot to plan routes, then import them into the Hammerheard Karoo Web interface that syncs the route down to my cycle computer.
-I use Strava to record journeys for posterity and later analysis, and also to try and keep in the habit of keeping going out on the bike.
-
-{{< figure
-    src="cargo.png"
-    alt="Picture of a Strava logged route map showing me taking some cardboard to the dump and getting lost along the way"
-    caption="Taking some cardboard to the dump and getting lost along the way."
->}}
-
-
-## Emergency Gear
+### Emergency Gear
 
 - Military compass and map of the Lancashire area
 - Emergency compact bivvy bag
@@ -109,14 +117,23 @@ I use Strava to record journeys for posterity and later analysis, and also to tr
 - First aid kit
 - Retro Nokia 4G Emergency phone and 2x Vodafone PAYG SIMs with £10 each on them
 
+
+### Software Used
+
+- [Strava](https://www.strava.com/)
+- [Komoot](https://www.komoot.com/)
+- [Hammerhead Karoo Web interface](https://www.hammerhead.io/)
+
+I use Komoot to plan routes, then import them into the Hammerheard Karoo Web interface that syncs the route down to my cycle computer.
+I use Strava to record journeys for posterity and later analysis, and also to try and keep in the habit of keeping going out on the bike.
+
 {{< figure
-    src="hillbike.jpg"
-    alt="Picture of my cargo bike on top of a hill somewhere in the South Ribble."
-    caption="On top of a hill somewhere in the South Ribble."
+    src="cargo.png"
+    alt="Picture of a Strava logged route map showing me taking some cardboard to the dump and getting lost along the way"
+    caption="Taking some cardboard to the dump and getting lost along the way."
 >}}
 
-
-## Clothes and Gear
+### Clothes and Gear
 
 A good set of cycling clothes is essential for comfortable all-weather all-year cycling, even in an area with a relatively 'mild' climate such as the North West.
 
@@ -133,8 +150,14 @@ A good set of cycling clothes is essential for comfortable all-weather all-year 
     alt="Picture of a man (David Craddock) wearing a cycle helmet with a long tubular helmet camera running from the front to back that looks slightly silly."
     caption="A dangerous man."
 >}}
+{{< figure
+    src="hillbike.jpg"
+    alt="Picture of my cargo bike on top of a hill somewhere in the South Ribble."
+    caption="On top of a hill somewhere in the South Ribble."
+>}}
 
-## Security
+
+### Security
 
 - Helmet camera that records front and back all journey
 - 1x LiteLock X1 Angle-grinder Resistant Bike Locks (Diamond Motorbike Solid Secure Rated)
