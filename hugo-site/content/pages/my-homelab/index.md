@@ -83,7 +83,7 @@ Here are the details:
 * Kuma Uptime linked to HomeAssistant so I can see at a glance what is broken on my network.
 * Locally hosted Jypter Notebook service.
 * Zoneminder open source CCTV PVR capturing from the security cameras.
-.. and more!
+* .. and more!
 
 {{< figure
     src="speed.png"
