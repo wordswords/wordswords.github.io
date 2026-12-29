@@ -34,6 +34,10 @@ Here are the details:
 * AI-assisted custom SELinux policies securing the Linux servers at a fundamental level - to help protect against AI-assisted attacks.
 * Almalinux used everywhere - this is more secure and reliable than Ubuntu/Debian and can make much better use of SELinux.
 * A secure VPN using software-defined security so no ports are exposed.
+* VLAN Segregation for safer use of IOT devices.
+* Multiple SSIDs for different wireless requirements - optimised for the local spectrum bandwidth.
+* A secure guest network for guests.
+* NO unpatched devices allowed to be used on the internet!
 
 ### Hardware:
 
@@ -41,7 +45,7 @@ Here are the details:
 * I use two Mikrotik devices for switching at 10Gb/sec level for fibre DAC and 1Gb/sec for legacy ethernet.
 * I have two ZigBee to IP adaptors which allows me to interface the HomeAssistant setup with low cost ZigBee buttons etc.
 * A 6 bay 48TB NAS Linux server that runs Debian, and hosts around 20 services, mostly using docker compose - TERRAMASTER F6-424 Max NAS Storage - 6Bay Core i5 1235U 10-Cores 12-Threads, 32GB DDR5 RAM Dual 10Gb/sec CAT UTP ethernet
-* 3x Windows 11 PCs which we use day-to-day as our 'daily drivers'.
+* 3x security-hardened Windows 11 PCs which we use day-to-day as our 'daily drivers'.
 * 2x Proxmox VA servers able to host numerous Almalinux instances.
 * E-readers and tablets linked to my calibre libraries.
 * 2x Reolink security cameras linked to HomeAssistant with zero traffic being sent external to the network.
