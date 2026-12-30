@@ -44,5 +44,5 @@ author: David Craddock
 ## The Ugly
 
 - Clint Eastwood passed away this year. And Patrick Stewart. RIP.
-- No other really bad things happened this year, [unlike many previous recently](https://davidcraddock.net/2024/12/22/retrospective-for-2024/), so I am extremely glad of that!
+- No other really bad things happened this year, [unlike many previous years](https://davidcraddock.net/2024/12/22/retrospective-for-2024/), so I am extremely glad of that!
 
