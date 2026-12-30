@@ -24,15 +24,21 @@ author: David Craddock
 - We now have someone who I actually respect as a Prime Minister here in the UK, and the Labour government he is part of have already passed several measures that will directly improve our living standards and help reduce costs. Which is good.
 - Trump suffered a historical defeat at the midterms which means the 'knives are out' for him, and I for one cannot wait until he is deposed.
 
+{{< figure
+    src="on-prem-ai.png"
+    alt="An on-premesis data centre, one of many which I hope will become how AI is delivered, instead of from the Frontier Lab systems."
+    caption="On-Prem AI has to be the future."
+>}}
+
 ## The Bad
 
 - The job market still looks extremely 'sketchy' - even for someone of my up-to-date skills and considerable experience. I expect things will have to change for the better soon. There is almost certainly going to be a large 'market adjustment' around the potential future value of frontier lab AI, and a move towards local AI hosting, on-prem hosting, and open-weight models. This should spur a reduction in the huge transfer of wealth, stocks, shares and money to the frontier labs, and should distribute things a bit more evenly, which can be only good for everyone who isn't in the top 0.1%, including providing more jobs to support these local models.
 - My homelab/home network got hacked, and I had to rebuild it from scratch, which took MONTHS and involved a huge AWS bill which I still haven't paid off yet. It was a learning experience for me, and I have tightened down security massively since then.
 
 {{< figure
-    src="ai.jpg"
-    alt="An on-premesis data centre, one of many which I hope will become how AI is delivered, instead of from the Frontier Lab systems."
-    caption="On-Prem AI has to be the future."
+    src="clint-patrick-heaven.png"
+    alt="A picture of Patrick Stewart and Clint Eastwood hanging out in heaven."
+    caption="They will be missed."
 >}}
 
 ## The Ugly
@@ -40,8 +46,3 @@ author: David Craddock
 - Clint Eastwood passed away this year. And Patrick Stewart. RIP.
 - No other really bad things happened this year, unlike most other years recently, so I am extremely glad of that!
 
-{{< figure
-    src="clint-patrick-heaven.png"
-    alt="A picture of Patrick Stewart and Clint Eastwood hanging out in heaven."
-    caption="They will be missed."
->}}
