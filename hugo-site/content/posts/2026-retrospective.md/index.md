@@ -1,8 +1,8 @@
 ---
 date: 2026-12-30T15:35:20+00:00
-title:
-url: /$1/
-image: /$2
+title: My 2026 Yearly Retrospective
+url: /2026-retrospective/
+image: /imperial.png
 author: David Craddock
 ---
 
