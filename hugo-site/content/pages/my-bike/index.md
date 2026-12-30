@@ -70,13 +70,13 @@ I have configured it so that I can move large objects and cargo similar to a sma
 - Tern extended stability cargo kickstand
 - Burley Bike Trailer Cargo Bungee Net
 
-## Tern Quick Haul D9 (NOT longtail)
+## Tern Quick Haul P9 (NOT longtail)
 
 I have the smaller sister bike to the 'big brother' longtail Tern Quick Haul Long above.
 
 This is more useful as a general-purpose bike, not for hauling cargo. It has a weight limit of 150kg compared to the longtail's 190kg.
 
-It is much lighter and easier to manoeuvre and less likely to be restricted when using on trains!
+It is much lighter and easier to manoeuvre, to haul over inappropriately sized turnstiles, and less likely to be restricted when using on trains!
 
 It also has a slightly longer range due to the weight. Both batteries are interchangeable so I often take both with me on long journeys.
 
