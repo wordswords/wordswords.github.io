@@ -59,6 +59,8 @@ Here are the details:
 * A wall-based smart calendar showing the various joint schedules and other useful informatoin we share in our family.
 * 6x Powerline adaptors establishing network connections between my living room, my bedroom, the bike shed, and the kitchen, where various networked hardware devices need to live.
 * Many IOT sensors connected to HomeAssistant - temp, humidity, power usage, presence sensors.. and so on.
+* Many IOT devices such as sirens, heaters, aircon, fans, music devices.. wired up to the network and HomeAssistant and controlled via automations from the sensors and/or buttons.
+* A Phillips Hue smart lighting system setup around the house with an entertainment area setup for light-synced gaming and music in the office, and connected to zigbee remotes so that one button switches on all the lights in the room.. etc.
 
 {{< figure
     src="wifi7.png"
