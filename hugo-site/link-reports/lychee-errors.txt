@@ -1,0 +1,540 @@
+📝 Summary
+---------------------
+🔍 Total........13458
+🔗 Unique........3754
+✅ Successful...13138
+⏳ Timeouts.........2
+🔀 Redirected....1307
+👻 Excluded.........7
+❓ Unknown..........0
+🚫 Errors.........311
+⛔ Unsupported....311
+
+Errors in /site/2007/05/17/craiglist-opens-a-brighton-uk-section/index.html
+[404] http://brighton.gumtree.com/ (at 35:74) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://brighton.gumtree.com/ --[301]--> https://brighton.gumtree.com/
+[503] https://news.ycombinator.com/submitlink?t=Craiglist%20opens%20a%20Brighton%2c%20UK%20section&u=http%3a%2f%2flocalhost%3a41873%2f2007%2f05%2f17%2fcraiglist-opens-a-brighton-uk-section%2f (at 37:8153) | Rejected status code: 503 Service Unavailable
+
+Errors in /site/2007/06/02/a-bit-of-theory/index.html
+[ERROR] http://clair.si.umich.edu:8080/wordpress/?p=11 (at 64:1066) | Connection failed. Check network connectivity and firewall settings
+[ERROR] http://www.cs.utexas.edu/~mooney/ir-course/ (at 66:74) | Connection refused - server may be down or port blocked
+[404] http://www1.cs.columbia.edu/~radev/SET07.html (at 65:67) | Rejected status code: 404 Not Found
+
+Errors in /site/2008/02/22/brighton-barcamp2/index.html
+[500] http://www.barcampbrighton.org/ (at 41:14) | Rejected status code: 500 Internal Server Error | Followed 2 redirects. Redirects: http://www.barcampbrighton.org/ --[301]--> http://barcampbrighton.org/ --[301]--> http://2013.barcampbrighton.org/
+
+Errors in /site/2008/02/28/a-poor-mans-vmware-workstation-vmware-server-under-ubuntu-710-vmware-player-under-windows-xp/index.html
+[526] http://x86virtualization.com/virtualizationnews/howto-install-vmware-server-on-ubuntu-710-part-1.html (at 52:1511) | Rejected status code: 526 Unknown status code | Followed 1 redirect. Redirects: http://x86virtualization.com/virtualizationnews/howto-install-vmware-server-on-ubuntu-710-part-1.html --[301]--> https://x86virtualization.com/virtualizationnews/howto-install-vmware-server-on-ubuntu-710-part-1.html
+[526] http://x86virtualization.com/virtualizationnews/howto-install-vmware-server-on-ubuntu-710-part-2.html (at 53:10) | Rejected status code: 526 Unknown status code | Followed 1 redirect. Redirects: http://x86virtualization.com/virtualizationnews/howto-install-vmware-server-on-ubuntu-710-part-2.html --[301]--> https://x86virtualization.com/virtualizationnews/howto-install-vmware-server-on-ubuntu-710-part-2.html
+
+Errors in /site/2008/03/17/yahoo-pipes/index.html
+[ERROR] http://pipes.yahoo.com/ (at 34:848) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2008/03/21/adexcellence-exam-passed/index.html
+[ERROR] http://www.adexcellence.com/ (at 38:491) | SSL certificate not trusted. Use --insecure if site is trusted | Followed 1 redirect. Redirects: http://www.adexcellence.com/ --[301]--> https://advertise.bingads.microsoft.com/en-us/resources/training/get-accredited
+[404] http://www.icrossing.co.uk/what-we-do/paid-search/ (at 37:962) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.icrossing.co.uk/what-we-do/paid-search/ --[301]--> https://www.icrossing.co.uk/what-we-do/paid-search/
+
+Errors in /site/2008/06/18/scraping-artists-bios-off-of-wikipedia/index.html
+[ERROR] http://whacked.net/2008/03/30/mashtape-and-apis/ (at 35:438) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2008/07/06/character-encoding-fix-with-php-mysql-5-and-ubuntu-server/index.html
+[403] https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2f2008%2f07%2f06%2fcharacter-encoding-fix-with-php-mysql-5-and-ubuntu-server%2f&title=Character%20encoding%20fix%20with%20PHP%2c%20MySQL%205%20and%20ubuntu-server&summary=Character%20encoding%20fix%20with%20PHP%2c%20MySQL%205%20and%20ubuntu-server&source=http%3a%2f%2flocalhost%3a41873%2f2008%2f07%2f06%2fcharacter-encoding-fix-with-php-mysql-5-and-ubuntu-server%2f (at 54:1212) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2f2008%2f07%2f06%2fcharacter-encoding-fix-with-php-mysql-5-and-ubuntu-server%2f&title=Character%20encoding%20fix%20with%20PHP%2c%20MySQL%205%20and%20ubuntu-server&summary=Character%20encoding%20fix%20with%20PHP%2c%20MySQL%205%20and%20ubuntu-server&source=http%3a%2f%2flocalhost%3a41873%2f2008%2f07%2f06%2fcharacter-encoding-fix-with-php-mysql-5-and-ubuntu-server%2f --[302]--> https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%3Fmini%3Dtrue%26url%3Dhttp%253a%252f%252flocalhost%253a41873%252f2008%252f07%252f06%252fcharacter-encoding-fix-with-php-mysql-5-and-ubuntu-server%252f%26title%3DCharacter%2520encoding%2520fix%2520with%2520PHP%252c%2520MySQL%25205%2520and%2520ubuntu-server%26summary%3DCharacter%2520encoding%2520fix%2520with%2520PHP%252c%2520MySQL%25205%2520and%2520ubuntu-server%26source%3Dhttp%253a%252f%252flocalhost%253a41873%252f2008%252f07%252f06%252fcharacter-encoding-fix-with-php-mysql-5-and-ubuntu-server%252f
+
+Errors in /site/2008/09/22/stanford-engineering-for-everyone/index.html
+[404] http://see.stanford.edu/default.aspx (at 25:1519) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://see.stanford.edu/default.aspx --[301]--> https://see.stanford.edu/default.aspx
+
+Errors in /site/2009/03/11/google-sync-for-mobile/index.html
+[404] http://www.google.com/support/mobile/bin/topic.py?topic=14794 (at 28:1272) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.google.com/support/mobile/bin/topic.py?topic=14794 --[301]--> https://support.google.com/topic/14794
+
+Errors in /site/2009/03/26/easyeclipse-vimplugin-for-python-development/index.html
+[ERROR] http://pydev.sourceforge.ne/ (at 41:140) | Connection failed. Check network connectivity and firewall settings
+[520] http://vimplugin.org/ (at 42:14) | Rejected status code: 520 Unknown status code | Followed 1 redirect. Redirects: http://vimplugin.org/ --[301]--> https://vimplugin.org/
+[500] http://www.easyeclipse.org/site/distributions/python.html (at 43:312) | Rejected status code: 500 Internal Server Error
+
+Errors in /site/2009/03/30/microkorg-python-midi-fun/index.html
+[404] http://trac2.assembla.com/pkaudio/wiki/pyrtmidi (at 42:382) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://trac2.assembla.com/pkaudio/wiki/pyrtmidi --[301]--> https://trac2.assembla.com/pkaudio/wiki/pyrtmidi
+[404] http://www.davidcraddock.net/images/midilib.py (at 43:189) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.davidcraddock.net/images/midilib.py --[301]--> https://www.davidcraddock.net/images/midilib.py --[301]--> https://wordswords.github.io/images/midilib.py
+[ERROR] http://www.dolphinmusic.co.uk/product/1773-m-audio-uno-usb.html (at 41:180) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2009/04/07/heart-rate-monitor-now-available-for-the-xo-laptop/index.html
+[TIMEOUT] http://xoexplosion.com/index.php?main_page=product_info&cPath=1_34&products_id=158 (at 43:58) | Request timed out
+
+Errors in /site/2009/10/07/regex-in-vim-simple/index.html
+[404] http://briancarper.net/blog/vim-regexes-are-awesome (at 82:20) | Rejected status code: 404 Not Found
+[403] http://stackoverflow.com/questions/825764/vim-regex-search-csv-string-and-paste-matches (at 82:148) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: http://stackoverflow.com/questions/825764/vim-regex-search-csv-string-and-paste-matches --[301]--> https://stackoverflow.com/questions/825764/vim-regex-search-csv-string-and-paste-matches
+[404] http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html (at 80:409) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html --[308]--> https://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html
+
+Errors in /site/2009/10/17/speed-climbing/index.html
+[404] http://www.youtube-nocookie.com/v/Fpm0m6bVfrM&hl=en&fs=1&rel=0 (at 34:1020) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.youtube-nocookie.com/v/Fpm0m6bVfrM&hl=en&fs=1&rel=0 --[301]--> https://www.youtube-nocookie.com/v/Fpm0m6bVfrM&hl=en&fs=1&rel=0
+
+Errors in /site/2010/01/14/php-sample-html-page-fetcher-and-parser/index.html
+[404] http://www.davidcraddock.net/uploads/code-sample.tar.gz (at 181:10) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.davidcraddock.net/uploads/code-sample.tar.gz --[301]--> https://www.davidcraddock.net/uploads/code-sample.tar.gz --[301]--> https://wordswords.github.io/uploads/code-sample.tar.gz
+
+Errors in /site/2010/03/20/the-linux-file-structure/index.html
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 38:232) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 38:297) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 45:100) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 45:165) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 50:143) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 50:208) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 57:289) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 57:354) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 61:422) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/1348573631.png (at 61:487) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/1348573631.png --> http://localhost:1313/wp-content/uploads/2010/03/1348573631.png
+[404] http://localhost:1313/wp-content/uploads/2010/03/got-root.jpg (at 34:854) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/got-root.jpg --> http://localhost:1313/wp-content/uploads/2010/03/got-root.jpg
+[404] http://localhost:1313/wp-content/uploads/2010/03/got-root.jpg (at 34:917) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/got-root.jpg --> http://localhost:1313/wp-content/uploads/2010/03/got-root.jpg
+
+Errors in /site/2010/03/20/tip-for-watching-the-completion-of-a-large-file-copy/index.html
+[404] http://localhost:1313/wp-content/uploads/2010/03/windows-copy.gif (at 46:871) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/windows-copy.gif --> http://localhost:1313/wp-content/uploads/2010/03/windows-copy.gif
+[404] http://localhost:1313/wp-content/uploads/2010/03/windows-copy.gif (at 46:938) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2010/03/windows-copy.gif --> http://localhost:1313/wp-content/uploads/2010/03/windows-copy.gif
+
+Errors in /site/2010/05/17/art-for-flash-games/index.html
+[ERROR] http://freelanceflashgames.com/news/2009/03/25/the-big-guide-to-hiring-an-artist/ (at 31:1139) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2010/05/17/ripping-movies-onto-the-iphone/index.html
+[TIMEOUT] http://thelittleappfactory.com/ripit/ (at 53:170) | Request timed out
+
+Errors in /site/2010/07/01/running-windows-7-on-my-macbook/index.html
+[ERROR] http://www.realtek.com/downloads/downloadsCheck.aspx?Langid=1&PNid=24&PFid=24&Level=4&Conn=3&DownTypeID=3&GetDown=false (at 31:2775) | Connection refused - server may be down or port blocked
+
+Errors in /site/2010/07/18/798/index.html
+[404] http://www.hyperionics.com/hc/downloads.asp (at 46:1044) | Rejected status code: 404 Not Found
+
+Errors in /site/2010/11/16/mac-bbc-radio-player/index.html
+[ERROR] http://whomwah.github.com/radioaunty/ (at 31:988) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2010/11/24/converting-week-numbers-to-dates/index.html
+[403] http://stackoverflow.com/questions/396913/in-python-how-do-i-find-the-date-of-the-first-monday-of-a-given-week (at 46:894) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: http://stackoverflow.com/questions/396913/in-python-how-do-i-find-the-date-of-the-first-monday-of-a-given-week --[301]--> https://stackoverflow.com/questions/396913/in-python-how-do-i-find-the-date-of-the-first-monday-of-a-given-week
+
+Errors in /site/2011/02/12/writing-simple-email-alerts-in-php-with-magpierss/index.html
+[525] http://svn.davidcraddock.net/weather-services/freezing.php (at 52:88) | Rejected status code: 525 Unknown status code | Followed 1 redirect. Redirects: http://svn.davidcraddock.net/weather-services/freezing.php --[301]--> https://svn.davidcraddock.net/weather-services/freezing.php
+
+Errors in /site/2011/02/24/a-3-day-weather-forecast-calendar-service/index.html
+[525] http://svn.davidcraddock.net/weather-services/ (at 175:121) | Rejected status code: 525 Unknown status code | Followed 1 redirect. Redirects: http://svn.davidcraddock.net/weather-services/ --[301]--> https://svn.davidcraddock.net/weather-services/
+
+Errors in /site/2011/03/02/restful-web-services/index.html
+[404] https://www.bbc.co.uk/iplayer/programmes/ (at 28:1583) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: https://www.bbc.co.uk/iplayer/programmes/ --[301]--> https://www.bbc.co.uk/iplayer/programmes
+[404] https://www.bbc.co.uk/iplayer/programmes/ (at 31:344) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: https://www.bbc.co.uk/iplayer/programmes/ --[301]--> https://www.bbc.co.uk/iplayer/programmes
+[404] https://www.bbc.co.uk/iplayer/programmes/24 (at 29:36) | Rejected status code: 404 Not Found
+[404] https://www.bbc.co.uk/iplayer/programmes/24 (at 34:83) | Rejected status code: 404 Not Found
+[404] https://www.bbc.co.uk/iplayer/programmes/25 (at 30:36) | Rejected status code: 404 Not Found
+[404] https://www.bbc.co.uk/iplayer/programmes/26 (at 31:36) | Rejected status code: 404 Not Found
+
+Errors in /site/2011/05/01/scraping-gumtree-property-adverts-with-python-and-beautifulsoup/index.html
+[404] http://www.davidcraddock.net/uploads/gumtree-scraper.tgz (at 315:714) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.davidcraddock.net/uploads/gumtree-scraper.tgz --[301]--> https://www.davidcraddock.net/uploads/gumtree-scraper.tgz --[301]--> https://wordswords.github.io/uploads/gumtree-scraper.tgz
+[403] https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2f2011%2f05%2f01%2fscraping-gumtree-property-adverts-with-python-and-beautifulsoup%2f&title=Scraping%20Gumtree%20Property%20Adverts%20with%20Python%20and%20BeautifulSoup&summary=Scraping%20Gumtree%20Property%20Adverts%20with%20Python%20and%20BeautifulSoup&source=http%3a%2f%2flocalhost%3a41873%2f2011%2f05%2f01%2fscraping-gumtree-property-adverts-with-python-and-beautifulsoup%2f (at 316:1193) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2f2011%2f05%2f01%2fscraping-gumtree-property-adverts-with-python-and-beautifulsoup%2f&title=Scraping%20Gumtree%20Property%20Adverts%20with%20Python%20and%20BeautifulSoup&summary=Scraping%20Gumtree%20Property%20Adverts%20with%20Python%20and%20BeautifulSoup&source=http%3a%2f%2flocalhost%3a41873%2f2011%2f05%2f01%2fscraping-gumtree-property-adverts-with-python-and-beautifulsoup%2f --[302]--> https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%3Fmini%3Dtrue%26url%3Dhttp%253a%252f%252flocalhost%253a41873%252f2011%252f05%252f01%252fscraping-gumtree-property-adverts-with-python-and-beautifulsoup%252f%26title%3DScraping%2520Gumtree%2520Property%2520Adverts%2520with%2520Python%2520and%2520BeautifulSoup%26summary%3DScraping%2520Gumtree%2520Property%2520Adverts%2520with%2520Python%2520and%2520BeautifulSoup%26source%3Dhttp%253a%252f%252flocalhost%253a41873%252f2011%252f05%252f01%252fscraping-gumtree-property-adverts-with-python-and-beautifulsoup%252f
+
+Errors in /site/2011/05/04/directory-names-not-visable-under-ls-change-your-colours/index.html
+[ERROR] http://linux-sxs.org/housekeeping/lscolors.html (at 31:80) | I/O error (HostUnreachable). Check network connectivity and server status
+
+Errors in /site/2011/09/07/jsoup-method-for-page-scraping/index.html
+[404] http://localhost:1313/wp-content/uploads/2011/09/soup.jpg (at 43:854) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2011/09/soup.jpg --> http://localhost:1313/wp-content/uploads/2011/09/soup.jpg
+[404] http://localhost:1313/wp-content/uploads/2011/09/soup.jpg (at 43:913) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2011/09/soup.jpg --> http://localhost:1313/wp-content/uploads/2011/09/soup.jpg
+
+Errors in /site/2012/02/11/java-1-6-on-rhel4/index.html
+[404] http://localhost:1313/wp-content/uploads/2012/02/red-hat-theme-party.jpg (at 37:839) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2012/02/red-hat-theme-party.jpg --> http://localhost:1313/wp-content/uploads/2012/02/red-hat-theme-party.jpg
+[404] http://localhost:1313/wp-content/uploads/2012/02/red-hat-theme-party.jpg (at 37:913) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2012/02/red-hat-theme-party.jpg --> http://localhost:1313/wp-content/uploads/2012/02/red-hat-theme-party.jpg
+
+Errors in /site/2012/04/12/converting-a-single-m2v-frame-into-jpeg/index.html
+[404] http://localhost:1313/wp-content/uploads/2012/04/stainless_steel_number_plate_frame_square.jpg (at 34:870) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2012/04/stainless_steel_number_plate_frame_square.jpg --> http://localhost:1313/wp-content/uploads/2012/04/stainless_steel_number_plate_frame_square.jpg
+[404] http://localhost:1313/wp-content/uploads/2012/04/stainless_steel_number_plate_frame_square.jpg (at 34:966) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2012/04/stainless_steel_number_plate_frame_square.jpg --> http://localhost:1313/wp-content/uploads/2012/04/stainless_steel_number_plate_frame_square.jpg
+
+Errors in /site/2013/03/01/tdd-talk/index.html
+[404] http://www.davidcraddock.net/uploads/TDDPresentation.pptx (at 38:97) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.davidcraddock.net/uploads/TDDPresentation.pptx --[301]--> https://www.davidcraddock.net/uploads/TDDPresentation.pptx --[301]--> https://wordswords.github.io/uploads/TDDPresentation.pptx
+[404] http://www.man-up.appspot.com/ (at 34:990) | Rejected status code: 404 Not Found
+[404] https://github.com/palf/tdd_path_ex/blob/master/python/fizzbuzz.py (at 38:551) | Rejected status code: 404 Not Found
+[404] https://github.com/palf/tdd_path_ex/blob/master/python/fizzbuzz_test.py (at 38:360) | Rejected status code: 404 Not Found
+
+Errors in /site/2013/06/11/iterm-for-osx-for-a-colourful-terminal-experience/index.html
+[404] http://localhost:1313/wp-content/uploads/2013/06/screen-shot-2013-06-11-at-17-06-36.png (at 34:869) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/06/screen-shot-2013-06-11-at-17-06-36.png --> http://localhost:1313/wp-content/uploads/2013/06/screen-shot-2013-06-11-at-17-06-36.png
+[404] http://localhost:1313/wp-content/uploads/2013/06/screen-shot-2013-06-11-at-17-06-36.png (at 34:958) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/06/screen-shot-2013-06-11-at-17-06-36.png --> http://localhost:1313/wp-content/uploads/2013/06/screen-shot-2013-06-11-at-17-06-36.png
+
+Errors in /site/2013/07/27/thehaiku-machine/index.html
+[404] http://localhost:1313/wp-content/uploads/2013/07/550px-write-a-haiku-poem-intro.jpg (at 40:837) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/07/550px-write-a-haiku-poem-intro.jpg --> http://localhost:1313/wp-content/uploads/2013/07/550px-write-a-haiku-poem-intro.jpg
+[404] http://localhost:1313/wp-content/uploads/2013/07/550px-write-a-haiku-poem-intro.jpg (at 40:922) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/07/550px-write-a-haiku-poem-intro.jpg --> http://localhost:1313/wp-content/uploads/2013/07/550px-write-a-haiku-poem-intro.jpg
+
+Errors in /site/2013/11/17/2013-career-retrospective/index.html
+[404] http://man-up.appspot.com/ (at 38:4514) | Rejected status code: 404 Not Found
+[404] http://www.bbc.co.uk/blogs/internet/posts/connected_red_button_launch (at 37:1350) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.bbc.co.uk/blogs/internet/posts/connected_red_button_launch --[302]--> https://www.bbc.co.uk/blogs/internet/posts/connected_red_button_launch --[301]--> https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Finternet%2Fposts%2Fconnected_red_button_launch
+
+Errors in /site/2013/11/17/android-debug-bridge-failing-to-detect-emulators-under-osx/index.html
+[404] http://localhost:1313/wp-content/uploads/2013/11/android.png (at 37:880) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/11/android.png --> http://localhost:1313/wp-content/uploads/2013/11/android.png
+[404] http://localhost:1313/wp-content/uploads/2013/11/android.png (at 37:942) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/11/android.png --> http://localhost:1313/wp-content/uploads/2013/11/android.png
+
+Errors in /site/2013/12/24/aeron-chair/index.html
+[404] http://localhost:1313/wp-content/uploads/2013/12/hero_aeron_work_1.jpg (at 53:18) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/12/hero_aeron_work_1.jpg --> http://localhost:1313/wp-content/uploads/2013/12/hero_aeron_work_1.jpg
+[404] http://localhost:1313/wp-content/uploads/2013/12/hero_aeron_work_1.jpg (at 53:90) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2013/12/hero_aeron_work_1.jpg --> http://localhost:1313/wp-content/uploads/2013/12/hero_aeron_work_1.jpg
+[ERROR] http://www.codinghorror.com/blog/2008/07/investing-in-a-quality-programming-chair.html (at 53:364) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2014/01/29/my-computer-build/index.html
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#backlight (at 166:7693) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#backlight --> http://localhost:1313/2014/01/29/my-computer-build/index.html#backlight
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#case (at 166:7346) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#case --> http://localhost:1313/2014/01/29/my-computer-build/index.html#case
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#cpu (at 166:7422) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#cpu --> http://localhost:1313/2014/01/29/my-computer-build/index.html#cpu
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#cpucooler (at 166:7451) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#cpucooler --> http://localhost:1313/2014/01/29/my-computer-build/index.html#cpucooler
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#gpu (at 166:7734) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#gpu --> http://localhost:1313/2014/01/29/my-computer-build/index.html#gpu
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#headphones (at 166:7784) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#headphones --> http://localhost:1313/2014/01/29/my-computer-build/index.html#headphones
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#headset (at 166:7868) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#headset --> http://localhost:1313/2014/01/29/my-computer-build/index.html#headset
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#keyboard (at 166:8140) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#keyboard --> http://localhost:1313/2014/01/29/my-computer-build/index.html#keyboard
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#keypad (at 166:8179) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#keypad --> http://localhost:1313/2014/01/29/my-computer-build/index.html#keypad
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#microphone (at 166:8027) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#microphone --> http://localhost:1313/2014/01/29/my-computer-build/index.html#microphone
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#mixer (at 166:7994) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#mixer --> http://localhost:1313/2014/01/29/my-computer-build/index.html#mixer
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#monitor (at 166:7656) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#monitor --> http://localhost:1313/2014/01/29/my-computer-build/index.html#monitor
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#motherboard (at 166:7377) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#motherboard --> http://localhost:1313/2014/01/29/my-computer-build/index.html#motherboard
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#mouse (at 166:8221) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#mouse --> http://localhost:1313/2014/01/29/my-computer-build/index.html#mouse
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#optical (at 166:7562) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#optical --> http://localhost:1313/2014/01/29/my-computer-build/index.html#optical
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#psu (at 166:7605) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#psu --> http://localhost:1313/2014/01/29/my-computer-build/index.html#psu
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#ram (at 166:7493) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#ram --> http://localhost:1313/2014/01/29/my-computer-build/index.html#ram
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#soundcard (at 166:7827) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#soundcard --> http://localhost:1313/2014/01/29/my-computer-build/index.html#soundcard
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#speakers (at 166:7905) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#speakers --> http://localhost:1313/2014/01/29/my-computer-build/index.html#speakers
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#speakerstands (at 166:7944) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#speakerstands --> http://localhost:1313/2014/01/29/my-computer-build/index.html#speakerstands
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#webcam (at 166:8105) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#webcam --> http://localhost:1313/2014/01/29/my-computer-build/index.html#webcam
+[ERROR] http://localhost:1313/2014/01/29/my-computer-build/index.html#wifi (at 166:7522) | Cannot find fragment | Remaps: file:///site/2014/01/29/my-computer-build/index.html#wifi --> http://localhost:1313/2014/01/29/my-computer-build/index.html#wifi
+[404] http://localhost:1313/wp-content/uploads/2014/01/case.jpg (at 167:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/case.jpg --> http://localhost:1313/wp-content/uploads/2014/01/case.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/case.jpg (at 167:69) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/case.jpg --> http://localhost:1313/wp-content/uploads/2014/01/case.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/g9x.jpg (at 175:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/g9x.jpg --> http://localhost:1313/wp-content/uploads/2014/01/g9x.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/g9x.jpg (at 175:68) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/g9x.jpg --> http://localhost:1313/wp-content/uploads/2014/01/g9x.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/gpu.jpg (at 169:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/gpu.jpg --> http://localhost:1313/wp-content/uploads/2014/01/gpu.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/gpu.jpg (at 169:68) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/gpu.jpg --> http://localhost:1313/wp-content/uploads/2014/01/gpu.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/headphones.jpg (at 170:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/headphones.jpg --> http://localhost:1313/wp-content/uploads/2014/01/headphones.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/headphones.jpg (at 170:75) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/headphones.jpg --> http://localhost:1313/wp-content/uploads/2014/01/headphones.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/headset1.jpg (at 172:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/headset1.jpg --> http://localhost:1313/wp-content/uploads/2014/01/headset1.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/headset1.jpg (at 172:73) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/headset1.jpg --> http://localhost:1313/wp-content/uploads/2014/01/headset1.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/keyboard.jpg (at 174:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/keyboard.jpg --> http://localhost:1313/wp-content/uploads/2014/01/keyboard.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/keyboard.jpg (at 174:73) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/keyboard.jpg --> http://localhost:1313/wp-content/uploads/2014/01/keyboard.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/mobo.jpg (at 168:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/mobo.jpg --> http://localhost:1313/wp-content/uploads/2014/01/mobo.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/mobo.jpg (at 168:69) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/mobo.jpg --> http://localhost:1313/wp-content/uploads/2014/01/mobo.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/soundcard.jpg (at 171:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/soundcard.jpg --> http://localhost:1313/wp-content/uploads/2014/01/soundcard.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/soundcard.jpg (at 171:74) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/soundcard.jpg --> http://localhost:1313/wp-content/uploads/2014/01/soundcard.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/speakers.jpg (at 173:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/speakers.jpg --> http://localhost:1313/wp-content/uploads/2014/01/speakers.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/01/speakers.jpg (at 173:73) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/01/speakers.jpg --> http://localhost:1313/wp-content/uploads/2014/01/speakers.jpg
+[ERROR] http://www.amazon.co.uk/gp/product/B00BF9MZZI/ref=oh_details_o02_s00_i01?ie=UTF8&psc=1#productDetails (at 176:411) | Cannot find fragment
+[404] http://www.razerzone.com/eu-en/gaming-keyboards-keypads/razer-orbweaver-stealth/ (at 174:643) | Rejected status code: 404 Not Found | Followed 3 redirects. Redirects: http://www.razerzone.com/eu-en/gaming-keyboards-keypads/razer-orbweaver-stealth/ --[301]--> https://www.razerzone.com/eu-en/gaming-keyboards-keypads/razer-orbweaver-stealth/ --[301]--> https://www.razer.com/eu-en/gaming-keyboards-keypads/razer-orbweaver-stealth/ --[301]--> https://www.razer.com/eu-en/gaming-keyboards-keypads/razer-orbweaver-stealth
+
+Errors in /site/2014/05/05/music-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2014/05/717azc6biwl-_sl1500_.jpg (at 40:725) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/717azc6biwl-_sl1500_.jpg --> http://localhost:1313/wp-content/uploads/2014/05/717azc6biwl-_sl1500_.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/717azc6biwl-_sl1500_.jpg (at 40:800) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/717azc6biwl-_sl1500_.jpg --> http://localhost:1313/wp-content/uploads/2014/05/717azc6biwl-_sl1500_.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/controller.jpeg (at 41:403) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/controller.jpeg --> http://localhost:1313/wp-content/uploads/2014/05/controller.jpeg
+[404] http://localhost:1313/wp-content/uploads/2014/05/controller.jpeg (at 41:469) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/controller.jpeg --> http://localhost:1313/wp-content/uploads/2014/05/controller.jpeg
+[404] http://localhost:1313/wp-content/uploads/2014/05/korg-electribe-er1-mk2.jpg (at 36:108) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/korg-electribe-er1-mk2.jpg --> http://localhost:1313/wp-content/uploads/2014/05/korg-electribe-er1-mk2.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/korg-electribe-er1-mk2.jpg (at 36:31) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/korg-electribe-er1-mk2.jpg --> http://localhost:1313/wp-content/uploads/2014/05/korg-electribe-er1-mk2.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/midisport.jpg (at 43:130) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/midisport.jpg --> http://localhost:1313/wp-content/uploads/2014/05/midisport.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/midisport.jpg (at 43:194) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/midisport.jpg --> http://localhost:1313/wp-content/uploads/2014/05/midisport.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/monotribe.jpg (at 39:495) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/monotribe.jpg --> http://localhost:1313/wp-content/uploads/2014/05/monotribe.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/monotribe.jpg (at 39:559) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/monotribe.jpg --> http://localhost:1313/wp-content/uploads/2014/05/monotribe.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/waldorfrocket-1.jpg (at 38:118) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/waldorfrocket-1.jpg --> http://localhost:1313/wp-content/uploads/2014/05/waldorfrocket-1.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/05/waldorfrocket-1.jpg (at 38:48) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/05/waldorfrocket-1.jpg --> http://localhost:1313/wp-content/uploads/2014/05/waldorfrocket-1.jpg
+[404] http://www.arturia.com/evolution/en/products/BeatStep/intro.html (at 37:691) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.arturia.com/evolution/en/products/BeatStep/intro.html --[308]--> https://www.arturia.com/evolution/en/products/BeatStep/intro.html
+[404] https://www.ableton.com/en/live/feature-comparison/ (at 34:1144) | Rejected status code: 404 Not Found
+
+Errors in /site/2014/06/12/a-algorithm-implementation-in-python/index.html
+[404] http://localhost:1313/wp-content/uploads/2014/06/pathfinding.jpg (at 43:857) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/06/pathfinding.jpg --> http://localhost:1313/wp-content/uploads/2014/06/pathfinding.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/06/pathfinding.jpg (at 43:923) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/06/pathfinding.jpg --> http://localhost:1313/wp-content/uploads/2014/06/pathfinding.jpg
+[404] https://github.com/wordswords/astarpython (at 146:34) | Rejected status code: 404 Not Found
+
+Errors in /site/2014/08/10/new-synthesiser-additions-microbrute-nord-drum-and-access-virus-a/index.html
+[404] http://localhost:1313/wp-content/uploads/2014/08/synths.jpg (at 41:1082) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/08/synths.jpg --> http://localhost:1313/wp-content/uploads/2014/08/synths.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/08/synths.jpg (at 41:1143) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/08/synths.jpg --> http://localhost:1313/wp-content/uploads/2014/08/synths.jpg
+
+Errors in /site/2014/09/03/pioneer-ddj-sr-serato-controller-review/index.html
+[404] http://localhost:1313/wp-content/uploads/2014/09/dj-controller.jpg (at 37:863) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/09/dj-controller.jpg --> http://localhost:1313/wp-content/uploads/2014/09/dj-controller.jpg
+[404] http://localhost:1313/wp-content/uploads/2014/09/dj-controller.jpg (at 37:931) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2014/09/dj-controller.jpg --> http://localhost:1313/wp-content/uploads/2014/09/dj-controller.jpg
+[404] http://www.dawsons.co.uk/stores/music-shop-manchester (at 37:2547) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.dawsons.co.uk/stores/music-shop-manchester --[301]--> https://www.dawsons.co.uk/stores/music-shop-manchester
+
+Errors in /site/2014/10/31/microkorg-original-novation-impulse-61/index.html
+[404] http://www.vintagesynth.com/korg/microkorg.php (at 34:1010) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.vintagesynth.com/korg/microkorg.php --[301]--> https://www.vintagesynth.com/korg/microkorg.php
+
+Errors in /site/2015/01/17/goals-for-the-year-2015/index.html
+[ERROR] http://cheeruplove.com/ (at 40:3225) | Connection failed. Check network connectivity and firewall settings
+[404] http://www.bbc.co.uk/careers/trainee-schemes-and-apprenticeships/extend/extend (at 42:714) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.bbc.co.uk/careers/trainee-schemes-and-apprenticeships/extend/extend --[301]--> https://www.bbc.co.uk/careers/trainee-schemes-and-apprenticeships/extend/extend
+
+Errors in /site/2015/06/21/instruments-that-i-use/index.html
+[ERROR] https://soniccharge.com/microtonic (at 33:43) | Network error: Connection reset by peer (os error 104)
+
+Errors in /site/2015/06/21/switching-audio-between-two-soundcards/index.html
+[404] http://localhost:1313/wp-content/uploads/2015/06/headphones_accept.png (at 40:858) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/06/headphones_accept.png --> http://localhost:1313/wp-content/uploads/2015/06/headphones_accept.png
+[404] http://localhost:1313/wp-content/uploads/2015/06/headphones_accept.png (at 40:930) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/06/headphones_accept.png --> http://localhost:1313/wp-content/uploads/2015/06/headphones_accept.png
+[ERROR] https://soundswitch.codeplex.com/ (at 40:1312) | Connection failed. Check network connectivity and firewall settings
+
+Errors in /site/2015/08/15/use-siri-apple-earphones-and-apple-music-together/index.html
+[404] http://localhost:1313/wp-content/uploads/2015/08/blog-post-image.png (at 37:1228) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/08/blog-post-image.png --> http://localhost:1313/wp-content/uploads/2015/08/blog-post-image.png
+[404] http://localhost:1313/wp-content/uploads/2015/08/blog-post-image.png (at 37:1298) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/08/blog-post-image.png --> http://localhost:1313/wp-content/uploads/2015/08/blog-post-image.png
+
+Errors in /site/2015/09/01/goals-for-the-year-2015-midway-update/index.html
+[404] http://localhost:1313/wp-content/uploads/2015/01/windingroad.jpg (at 112:3099) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/01/windingroad.jpg --> http://localhost:1313/wp-content/uploads/2015/01/windingroad.jpg
+[404] http://localhost:1313/wp-content/uploads/2015/01/windingroad.jpg (at 112:3165) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/01/windingroad.jpg --> http://localhost:1313/wp-content/uploads/2015/01/windingroad.jpg
+
+Errors in /site/2015/09/02/completed-eurorack/index.html
+[404] http://localhost:1313/wp-content/uploads/2015/09/eurorack.png (at 34:3896) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/09/eurorack.png --> http://localhost:1313/wp-content/uploads/2015/09/eurorack.png
+[404] http://localhost:1313/wp-content/uploads/2015/09/eurorack.png (at 34:3959) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/09/eurorack.png --> http://localhost:1313/wp-content/uploads/2015/09/eurorack.png
+
+Errors in /site/2015/09/28/introversion-extroversion-and-being-a-bbc-software-engineer/index.html
+[404] http://localhost:1313/wp-content/uploads/2015/09/512etxcgw6l-_sx379_bo1204203200_.jpg (at 55:2320) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/09/512etxcgw6l-_sx379_bo1204203200_.jpg --> http://localhost:1313/wp-content/uploads/2015/09/512etxcgw6l-_sx379_bo1204203200_.jpg
+[404] http://localhost:1313/wp-content/uploads/2015/09/introvert.jpg (at 52:881) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/09/introvert.jpg --> http://localhost:1313/wp-content/uploads/2015/09/introvert.jpg
+[404] http://localhost:1313/wp-content/uploads/2015/09/introvert.jpg (at 52:945) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/09/introvert.jpg --> http://localhost:1313/wp-content/uploads/2015/09/introvert.jpg
+
+Errors in /site/2015/09/28/scope-in-javascript/index.html
+[403] http://stackoverflow.com/questions/500431/what-is-the-scope-of-variables-in-javascript (at 31:955) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: http://stackoverflow.com/questions/500431/what-is-the-scope-of-variables-in-javascript --[301]--> https://stackoverflow.com/questions/500431/what-is-the-scope-of-variables-in-javascript
+
+Errors in /site/2015/10/15/voice-control-for-home-automation-having-a-virtual-assitant-in-your-living-room/index.html
+[404] http://www.amazon.com/Amazon-SK705DI-Echo/dp/B00X4WHP5E (at 31:2053) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://www.amazon.com/Amazon-SK705DI-Echo/dp/B00X4WHP5E --[301]--> https://www.amazon.com/Amazon-SK705DI-Echo/dp/B00X4WHP5E
+
+Errors in /site/2015/11/08/biggest-disappointment-purchases-for-pc-razer-tiamat-lightpack/index.html
+[404] http://www.davidcraddock.net/my-computer-setup/ (at 37:887) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.davidcraddock.net/my-computer-setup/ --[301]--> https://www.davidcraddock.net/my-computer-setup/ --[301]--> https://wordswords.github.io/my-computer-setup/
+[429] http://www.roccat.org/en-GB/Products/Gaming-Sound/Kave-Series/Kave-XTD-5-1-Analog/ (at 38:1102) | Rejected status code: 429 Too Many Requests | Followed 4 redirects. Redirects: http://www.roccat.org/en-GB/Products/Gaming-Sound/Kave-Series/Kave-XTD-5-1-Analog/ --[301]--> https://www.roccat.org/en-GB/Products/Gaming-Sound/Kave-Series/Kave-XTD-5-1-Analog/ --[301]--> https://www.roccat.org/en-GB/Products/Gaming-Sound/Kave-Series/Kave-XTD-5-1-Analog/ --[301]--> https://www.roccat.org/en-GB/Products/Gaming-Sound/Kave-Series/Kave-XTD-5-1-Analog/ --[301]--> https://www.roccat.org/en-GB/Products/Gaming-Sound/Kave-Series/Kave-XTD-5-1-Analog/
+
+Errors in /site/2015/12/21/top-5-recommended-upgrades-for-your-pc/index.html
+[404] http://localhost:1313/wp-content/uploads/2015/12/upgrades.jpg (at 65:193) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2015/12/upgrades.jpg --> http://localhost:1313/wp-content/uploads/2015/12/upgrades.jpg
+[404] http://www.davidcraddock.net/my-computer-setup/ (at 64:928) | Error (cached)
+
+Errors in /site/2016/01/24/my-basic-eurorack-technique/index.html
+[404] http://localhost:1313/wp-content/uploads/2016/01/eurorack.png (at 25:1614) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2016/01/eurorack.png --> http://localhost:1313/wp-content/uploads/2016/01/eurorack.png
+[404] http://localhost:1313/wp-content/uploads/2016/01/untitled-diagram.png (at 25:1742) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2016/01/untitled-diagram.png --> http://localhost:1313/wp-content/uploads/2016/01/untitled-diagram.png
+[429] https://api.soundcloud.com/tracks/216449918%22 (at 26:259) | Rejected status code: 429 Too Many Requests
+[429] https://api.soundcloud.com/tracks/238832020%22 (at 25:1937) | Rejected status code: 429 Too Many Requests
+
+Errors in /site/2016/01/25/adat-with-digi-002-console-dont-throw-them-away-just-yet/index.html
+[404] http://us.focusrite.com/answerbase/how-to-connect-an-octopre-mk-ii-to-a-saffire-pro-40-via-adat (at 32:1282) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: http://us.focusrite.com/answerbase/how-to-connect-an-octopre-mk-ii-to-a-saffire-pro-40-via-adat --[301]--> https://us.focusrite.com/answerbase/how-to-connect-an-octopre-mk-ii-to-a-saffire-pro-40-via-adat
+
+Errors in /site/2016/02/06/audio-routing-for-my-pc/index.html
+[404] http://localhost:1313/wp-content/uploads/2016/02/untitled-diagram.png (at 25:1432) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2016/02/untitled-diagram.png --> http://localhost:1313/wp-content/uploads/2016/02/untitled-diagram.png
+
+Errors in /site/2016/03/26/my-vim-configuration/index.html
+[404] http://localhost:1313/wp-content/uploads/2016/03/screen-shot-2016-03-26-at-04-00-46.png (at 64:853) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2016/03/screen-shot-2016-03-26-at-04-00-46.png --> http://localhost:1313/wp-content/uploads/2016/03/screen-shot-2016-03-26-at-04-00-46.png
+
+Errors in /site/2016/04/16/eurorack-2016/index.html
+[404] http://localhost:1313/wp-content/uploads/2016/04/eurorack.png (at 37:2855) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2016/04/eurorack.png --> http://localhost:1313/wp-content/uploads/2016/04/eurorack.png
+
+Errors in /site/2016/12/03/music-workflow-2017/index.html
+[404] http://localhost:1313/wp-content/uploads/2016/12/workflow-setup-2.png (at 91:1023) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2016/12/workflow-setup-2.png --> http://localhost:1313/wp-content/uploads/2016/12/workflow-setup-2.png
+[404] http://www.nordkeyboards.com/products/nord-drum (at 91:2110) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: http://www.nordkeyboards.com/products/nord-drum --[301]--> https://www.nordkeyboards.com/products/nord-drum --[308]--> https://www.nordkeyboards.com/products/nord-drum/
+[404] https://www.modulargrid.net/e/racks/view/350623 (at 91:1913) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: https://www.modulargrid.net/e/racks/view/350623 --[301]--> https://modulargrid.net/e/racks/view/350623
+
+Errors in /site/2017/02/11/studio-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2017/02/img_0024.jpg (at 67:848) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2017/02/img_0024.jpg --> http://localhost:1313/wp-content/uploads/2017/02/img_0024.jpg
+
+Errors in /site/2017/04/16/finished-planning-my-eurorack-modular-synthesizer/index.html
+[404] http://localhost:1313/wp-content/uploads/2017/04/screen-shot-2017-04-16-at-22-58-16.png (at 25:1947) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2017/04/screen-shot-2017-04-16-at-22-58-16.png --> http://localhost:1313/wp-content/uploads/2017/04/screen-shot-2017-04-16-at-22-58-16.png
+
+Errors in /site/2017/06/16/finished-eurorack/index.html
+[404] http://localhost:1313/wp-content/uploads/2017/06/finished-modular.jpg (at 34:1239) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2017/06/finished-modular.jpg --> http://localhost:1313/wp-content/uploads/2017/06/finished-modular.jpg
+[404] https://www.modulargrid.net/e/racks/view/350623 (at 34:1396) | Error (cached)
+
+Errors in /site/2018/05/20/home-cinema-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2018/05/monitor.jpg (at 35:281) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2018/05/monitor.jpg --> http://localhost:1313/wp-content/uploads/2018/05/monitor.jpg
+[404] http://localhost:1313/wp-content/uploads/2018/05/speakers.jpg (at 35:861) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2018/05/speakers.jpg --> http://localhost:1313/wp-content/uploads/2018/05/speakers.jpg
+[404] http://localhost:1313/wp-content/uploads/2018/05/untitled-diagram-1.png (at 40:271) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2018/05/untitled-diagram-1.png --> http://localhost:1313/wp-content/uploads/2018/05/untitled-diagram-1.png
+[404] http://localhost:1313/wp-content/uploads/2018/05/untitled-diagram-1.png (at 40:344) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2018/05/untitled-diagram-1.png --> http://localhost:1313/wp-content/uploads/2018/05/untitled-diagram-1.png
+[404] https://www2.meethue.com/en-gb/support/entertainment (at 36:59) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: https://www2.meethue.com/en-gb/support/entertainment --[301]--> https://www.philips-hue.com/en-gb/support/entertainment
+
+Errors in /site/2020/01/30/studio-setup-in-2020/index.html
+[404] http://localhost:1313/wp-content/uploads/2020/01/img_20200130_1437551.jpg (at 41:28) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2020/01/img_20200130_1437551.jpg --> http://localhost:1313/wp-content/uploads/2020/01/img_20200130_1437551.jpg
+
+Errors in /site/2020/12/11/finally-my-27u-eurorack-is-complete/index.html
+[404] http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215456.jpg?w=576 (at 56:51) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2020/12/img_20201211_215456.jpg?w=576 --> http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215456.jpg?w=576
+[404] http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215508.jpg?w=576 (at 57:48) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2020/12/img_20201211_215508.jpg?w=576 --> http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215508.jpg?w=576
+[404] http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215515-1.jpg?w=1024 (at 55:877) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2020/12/img_20201211_215515-1.jpg?w=1024 --> http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215515-1.jpg?w=1024
+[404] http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215550.jpg?w=576 (at 58:49) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2020/12/img_20201211_215550.jpg?w=576 --> http://localhost:1313/wp-content/uploads/2020/12/img_20201211_215550.jpg?w=576
+
+Errors in /site/2021/02/14/twitch-dj-streaming-technical-setup/index.html
+[404] http://localhost:1313/contact (at 49:9110) | Rejected status code: 404 Not Found | Remaps: file:///site/contact --> http://localhost:1313/contact
+[404] http://localhost:1313/wp-content/uploads/2021/02/setupone.jpg?w=1024 (at 49:1045) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/02/setupone.jpg?w=1024 --> http://localhost:1313/wp-content/uploads/2021/02/setupone.jpg?w=1024
+[404] http://localhost:1313/wp-content/uploads/2021/02/setupthree.jpg?w=1024 (at 49:873) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/02/setupthree.jpg?w=1024 --> http://localhost:1313/wp-content/uploads/2021/02/setupthree.jpg?w=1024
+[404] http://localhost:1313/wp-content/uploads/2021/02/setuptwo.jpg?w=1024 (at 49:960) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/02/setuptwo.jpg?w=1024 --> http://localhost:1313/wp-content/uploads/2021/02/setuptwo.jpg?w=1024
+
+Errors in /site/2021/02/18/dj-books-reviewed/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/02/frank.jpg?w=318 (at 34:854) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/02/frank.jpg?w=318 --> http://localhost:1313/wp-content/uploads/2021/02/frank.jpg?w=318
+[404] https://futuredjs.org/book/ (at 35:1780) | Rejected status code: 404 Not Found
+
+Errors in /site/2021/02/26/26-2-2021-dj-setup-with-diagrams/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/02/dj-setup-audio-flowchart.jpg?w=741 (at 32:115) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/02/dj-setup-audio-flowchart.jpg?w=741 --> http://localhost:1313/wp-content/uploads/2021/02/dj-setup-audio-flowchart.jpg?w=741
+[404] http://localhost:1313/wp-content/uploads/2021/02/dj-setup.jpg?w=705 (at 32:33) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/02/dj-setup.jpg?w=705 --> http://localhost:1313/wp-content/uploads/2021/02/dj-setup.jpg?w=705
+
+Errors in /site/2021/03/04/2020-retrospective-wow-what-a-year/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/03/background.jpg?w=739 (at 58:3105) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/03/background.jpg?w=739 --> http://localhost:1313/wp-content/uploads/2021/03/background.jpg?w=739
+[404] http://localhost:1313/wp-content/uploads/2021/03/wfh.jpg?w=739 (at 59:1629) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/03/wfh.jpg?w=739 --> http://localhost:1313/wp-content/uploads/2021/03/wfh.jpg?w=739
+
+Errors in /site/2021/04/08/dj-setup-8-4-21/index.html
+[404] http://localhost:1313/my-computer-setup (at 38:2577) | Rejected status code: 404 Not Found | Remaps: file:///site/my-computer-setup --> http://localhost:1313/my-computer-setup
+[404] http://localhost:1313/wp-content/uploads/2021/04/ableton-vcm600-set.png (at 36:196) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/04/ableton-vcm600-set.png --> http://localhost:1313/wp-content/uploads/2021/04/ableton-vcm600-set.png
+[404] http://localhost:1313/wp-content/uploads/2021/04/dj-setup-21-4-2021.png (at 36:2084) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/04/dj-setup-21-4-2021.png --> http://localhost:1313/wp-content/uploads/2021/04/dj-setup-21-4-2021.png
+[404] http://localhost:1313/wp-content/uploads/2021/04/dj-setup-flowchart.png (at 38:24) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/04/dj-setup-flowchart.png --> http://localhost:1313/wp-content/uploads/2021/04/dj-setup-flowchart.png
+[404] http://localhost:1313/wp-content/uploads/2021/04/hybridsetup.jpg (at 31:890) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/04/hybridsetup.jpg --> http://localhost:1313/wp-content/uploads/2021/04/hybridsetup.jpg
+[403] http://www.ebay.co.uk/ (at 43:13) | Rejected status code: 403 Forbidden
+[404] https://www.youtube.com/watch?v=GpZ7o (at 31:1507) | Rejected status code: 404 Not Found
+
+Errors in /site/2021/04/26/resolume-midi-control-in-my-twitch-djing-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/04/img_20210426_191312.jpg (at 31:881) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/04/img_20210426_191312.jpg --> http://localhost:1313/wp-content/uploads/2021/04/img_20210426_191312.jpg
+[404] http://localhost:1313/wp-content/uploads/2021/04/resolume.png (at 31:2746) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/04/resolume.png --> http://localhost:1313/wp-content/uploads/2021/04/resolume.png
+
+Errors in /site/2021/05/11/lighting-and-camera-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/05/huelightsync.png (at 74:24) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/05/huelightsync.png --> http://localhost:1313/wp-content/uploads/2021/05/huelightsync.png
+[404] http://localhost:1313/wp-content/uploads/2021/05/huelightsyncdisco.png (at 75:24) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/05/huelightsyncdisco.png --> http://localhost:1313/wp-content/uploads/2021/05/huelightsyncdisco.png
+[404] http://localhost:1313/wp-content/uploads/2021/05/studio-lighting-diagram.png (at 73:3024) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/05/studio-lighting-diagram.png --> http://localhost:1313/wp-content/uploads/2021/05/studio-lighting-diagram.png
+
+Errors in /site/2021/06/09/using-navidrome-on-a-rpi3-to-host-my-music-collection-for-djing-so-i-can-listen-between-sets/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/06/navidrome.jpg (at 33:78) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/06/navidrome.jpg --> http://localhost:1313/wp-content/uploads/2021/06/navidrome.jpg
+[ERROR] http://navidrome.local/ (at 32:111) | Connection failed. Check network connectivity and firewall settings
+[404] https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en_GB&gl=US (at 33:1207) | Rejected status code: 404 Not Found
+
+Errors in /site/2021/06/13/making-twitch-dj-promo-mix-videos/index.html
+[404] https://drive.google.com/file/d/1qezKXSAvBK29hUCcuRNx1i3-fnodVss9/view (at 29:1456) | Rejected status code: 404 Not Found
+[ERROR] https://www.dlmixcloud.com/ (at 26:847) | SSL certificate not trusted. Use --insecure if site is trusted
+
+Errors in /site/2021/08/07/my-psp-entertainment-system-for-2021/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/08/img_20210807_205006.jpg (at 35:207) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/08/img_20210807_205006.jpg --> http://localhost:1313/wp-content/uploads/2021/08/img_20210807_205006.jpg
+[404] http://localhost:1313/wp-content/uploads/2021/08/mgs.jpg (at 34:4233) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/08/mgs.jpg --> http://localhost:1313/wp-content/uploads/2021/08/mgs.jpg
+[404] http://localhost:1313/wp-content/uploads/2021/08/psp.jpg (at 34:872) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/08/psp.jpg --> http://localhost:1313/wp-content/uploads/2021/08/psp.jpg
+
+Errors in /site/2021/09/21/how-to-fix-plex-media-servers-various-artists-problem-using-beets-io-and-other-tools/index.html
+[404] http://localhost:1313/wp-content/uploads/2021/09/fabric.png (at 35:2184) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2021/09/fabric.png --> http://localhost:1313/wp-content/uploads/2021/09/fabric.png
+
+Errors in /site/2022/01/01/retrospective-on-2021/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/01/eurorack.jpg?w=739 (at 70:956) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/01/eurorack.jpg?w=739 --> http://localhost:1313/wp-content/uploads/2022/01/eurorack.jpg?w=739
+
+Errors in /site/2022/03/03/dj-setup-03-03-2022/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/03/dj-setup.jpg (at 64:851) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/03/dj-setup.jpg --> http://localhost:1313/wp-content/uploads/2022/03/dj-setup.jpg
+
+Errors in /site/2022/03/08/using-vim-as-a-word-processor/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/03/goyo.png (at 28:4543) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/03/goyo.png --> http://localhost:1313/wp-content/uploads/2022/03/goyo.png
+[404] http://localhost:1313/wp-content/uploads/2022/03/languagetoolchecker.png (at 29:1454) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/03/languagetoolchecker.png --> http://localhost:1313/wp-content/uploads/2022/03/languagetoolchecker.png
+
+Errors in /site/2022/03/16/video-tools-i-use-for-my-media-collection/index.html
+[301] https://www.plex.tv/media-server-downloads/ (at 66:10) | Rejected status code: 301 Moved Permanently | Followed 10 redirects. Redirects: https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/ --[301]--> https://www.plex.tv/media-server-downloads/
+
+Errors in /site/2022/05/02/dj-setup-2-5-22/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/05/dj-setup.drawio.png (at 73:3790) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/05/dj-setup.drawio.png --> http://localhost:1313/wp-content/uploads/2022/05/dj-setup.drawio.png
+[404] http://localhost:1313/wp-content/uploads/2022/05/djsetup.jpg (at 73:2979) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/05/djsetup.jpg --> http://localhost:1313/wp-content/uploads/2022/05/djsetup.jpg
+
+Errors in /site/2022/05/15/home-network-design/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/05/screenshot-2022-05-15-at-00-10-35-linkedin-2.png (at 34:852) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/05/screenshot-2022-05-15-at-00-10-35-linkedin-2.png --> http://localhost:1313/wp-content/uploads/2022/05/screenshot-2022-05-15-at-00-10-35-linkedin-2.png
+
+Errors in /site/2022/06/19/midi-routing-for-home-studio/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/06/midi-routing.drawio.png (at 31:1678) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/06/midi-routing.drawio.png --> http://localhost:1313/wp-content/uploads/2022/06/midi-routing.drawio.png
+
+Errors in /site/2022/07/28/home-network-design-28-7-22/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/07/untitled-diagram.drawio.png (at 79:847) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/07/untitled-diagram.drawio.png --> http://localhost:1313/wp-content/uploads/2022/07/untitled-diagram.drawio.png
+[404] http://localhost:1313/wp-content/uploads/2022/07/untitled-diagram.drawio.png (at 79:925) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/07/untitled-diagram.drawio.png --> http://localhost:1313/wp-content/uploads/2022/07/untitled-diagram.drawio.png
+
+Errors in /site/2022/08/09/digital-game-collecting/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/08/stats.png?w=739 (at 63:135) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/08/stats.png?w=739 --> http://localhost:1313/wp-content/uploads/2022/08/stats.png?w=739
+
+Errors in /site/2022/08/18/sleep-tracking/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/08/latest-sleep.png (at 35:1894) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/08/latest-sleep.png --> http://localhost:1313/wp-content/uploads/2022/08/latest-sleep.png
+[404] http://localhost:1313/wp-content/uploads/2022/08/sleep-then.png (at 35:1668) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/08/sleep-then.png --> http://localhost:1313/wp-content/uploads/2022/08/sleep-then.png
+[429] https://www.withings.com/it/en/sleep-analyzer (at 34:2774) | Rejected status code: 429 Too Many Requests | Followed 8 redirects. Redirects: https://www.withings.com/it/en/sleep-analyzer --[302]--> https://www.withings.com/en/sleep-analyzer --[301]--> https://www.withings.com/en/products/sleep-analyzer --[302]--> https://www.withings.com/en/sleep-analyzer --[301]--> https://www.withings.com/en/products/sleep-analyzer --[302]--> https://www.withings.com/en/sleep-analyzer --[301]--> https://www.withings.com/en/products/sleep-analyzer --[302]--> https://www.withings.com/en/sleep-analyzer --[301]--> https://www.withings.com/en/products/sleep-analyzer
+
+Errors in /site/2022/09/08/home-network-september-2022/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/09/home-network-sept-22.drawio1.png (at 55:979) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/09/home-network-sept-22.drawio1.png --> http://localhost:1313/wp-content/uploads/2022/09/home-network-sept-22.drawio1.png
+
+Errors in /site/2022/09/27/current-dj-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png (at 100:2757) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png --> http://localhost:1313/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png
+[404] http://localhost:1313/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png (at 100:2845) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png --> http://localhost:1313/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png
+[404] http://localhost:1313/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png (at 101:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png --> http://localhost:1313/wp-content/uploads/2022/09/wiring-diagram-for-studio.drawio2.png
+
+Errors in /site/2023/01/19/books-that-have-changed-the-way-i-see-the-practice-of-software-engineering/index.html
+[404] http://localhost:1313/wp-content/uploads/2023/01/agiletesting.jpg (at 59:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/agiletesting.jpg --> http://localhost:1313/wp-content/uploads/2023/01/agiletesting.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/01/agiletesting.jpg (at 59:77) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/agiletesting.jpg --> http://localhost:1313/wp-content/uploads/2023/01/agiletesting.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/01/cleanagile.jpeg (at 57:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/cleanagile.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/cleanagile.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/cleanagile.jpeg (at 57:76) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/cleanagile.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/cleanagile.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/cleancode.jpeg (at 51:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/cleancode.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/cleancode.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/cleancode.jpeg (at 51:75) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/cleancode.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/cleancode.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/cleancoder.jpg (at 53:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/cleancoder.jpg --> http://localhost:1313/wp-content/uploads/2023/01/cleancoder.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/01/cleancoder.jpg (at 53:75) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/cleancoder.jpg --> http://localhost:1313/wp-content/uploads/2023/01/cleancoder.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/01/craft.jpeg (at 55:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/craft.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/craft.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/craft.jpeg (at 55:71) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/craft.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/craft.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/phil.jpeg (at 61:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/phil.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/phil.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/phil.jpeg (at 61:70) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/phil.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/phil.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/phoenix-1.jpg (at 49:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/phoenix-1.jpg --> http://localhost:1313/wp-content/uploads/2023/01/phoenix-1.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/01/phoenix-1.jpg?w=201 (at 49:74) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/phoenix-1.jpg?w=201 --> http://localhost:1313/wp-content/uploads/2023/01/phoenix-1.jpg?w=201
+[404] http://localhost:1313/wp-content/uploads/2023/01/prag.jpeg (at 47:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/prag.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/prag.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/prag.jpeg (at 47:70) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/prag.jpeg --> http://localhost:1313/wp-content/uploads/2023/01/prag.jpeg
+[404] http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-57-07-mythical-man-month-the-essays-on-software-engineering-anniversary-edition-amazon.co_.uk-brooks-jr.-frederick-8580001065793-books.png (at 43:1112) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-57-07-mythical-man-month-the-essays-on-software-engineering-anniversary-edition-amazon.co_.uk-brooks-jr.-frederick-8580001065793-books.png --> http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-57-07-mythical-man-month-the-essays-on-software-engineering-anniversary-edition-amazon.co_.uk-brooks-jr.-frederick-8580001065793-books.png
+[404] http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-57-07-mythical-man-month-the-essays-on-software-engineering-anniversary-edition-amazon.co_.uk-brooks-jr.-frederick-8580001065793-books.png (at 43:895) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-57-07-mythical-man-month-the-essays-on-software-engineering-anniversary-edition-amazon.co_.uk-brooks-jr.-frederick-8580001065793-books.png --> http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-57-07-mythical-man-month-the-essays-on-software-engineering-anniversary-edition-amazon.co_.uk-brooks-jr.-frederick-8580001065793-books.png
+[404] http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-58-31-the-cathedral-the-bazaar-amazon.co_.uk-raymond-eric-9780596001087-books.png (at 45:10) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-58-31-the-cathedral-the-bazaar-amazon.co_.uk-raymond-eric-9780596001087-books.png --> http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-58-31-the-cathedral-the-bazaar-amazon.co_.uk-raymond-eric-9780596001087-books.png
+[404] http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-58-31-the-cathedral-the-bazaar-amazon.co_.uk-raymond-eric-9780596001087-books.png (at 45:170) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-58-31-the-cathedral-the-bazaar-amazon.co_.uk-raymond-eric-9780596001087-books.png --> http://localhost:1313/wp-content/uploads/2023/01/screenshot-2023-01-19-at-08-58-31-the-cathedral-the-bazaar-amazon.co_.uk-raymond-eric-9780596001087-books.png
+
+Errors in /site/2023/02/23/optical-drive-cleaners-and-home-entertainment-test-tools/index.html
+[404] http://localhost:1313/wp-content/uploads/2023/02/20230223_094304.jpg (at 28:2162) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/02/20230223_094304.jpg --> http://localhost:1313/wp-content/uploads/2023/02/20230223_094304.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/02/20230223_094304.jpg (at 28:2232) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/02/20230223_094304.jpg --> http://localhost:1313/wp-content/uploads/2023/02/20230223_094304.jpg
+
+Errors in /site/2023/09/22/latest-remote-guitar-lesson-setup/index.html
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_165303.jpg (at 86:793) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_165303.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_165303.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_165303.jpg (at 86:863) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_165303.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_165303.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170132.jpg (at 89:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170132.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170132.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170132.jpg (at 89:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170132.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170132.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170137.jpg (at 90:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170137.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170137.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170137.jpg (at 90:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170137.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170137.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170154.jpg (at 88:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170154.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170154.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170154.jpg (at 88:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170154.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170154.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170213.jpg (at 87:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170213.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170213.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170213.jpg (at 87:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170213.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170213.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170521.jpg (at 88:685) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170521.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170521.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/08/20230802_170521.jpg (at 88:755) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/08/20230802_170521.jpg --> http://localhost:1313/wp-content/uploads/2023/08/20230802_170521.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_163702.jpg (at 85:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_163702.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_163702.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_163702.jpg (at 85:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_163702.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_163702.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_163710.jpg (at 84:1022) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_163710.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_163710.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_163710.jpg (at 84:1092) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_163710.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_163710.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165149.jpg (at 82:5270) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165149.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165149.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165149.jpg (at 82:5340) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165149.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165149.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165150.jpg (at 83:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165150.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165150.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165150.jpg (at 83:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165150.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165150.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165155.jpg (at 84:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165155.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165155.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165155.jpg (at 84:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165155.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165155.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165202.jpg (at 84:271) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165202.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165202.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_165202.jpg (at 84:341) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_165202.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_165202.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_180318.jpg (at 86:14) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_180318.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_180318.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/09/20230922_180318.jpg (at 86:84) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/09/20230922_180318.jpg --> http://localhost:1313/wp-content/uploads/2023/09/20230922_180318.jpg
+
+Errors in /site/2023/11/25/retrospective-for-2023/index.html
+[404] http://localhost:1313/wp-content/uploads/2023/11/e.jpg (at 82:5430) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/11/e.jpg --> http://localhost:1313/wp-content/uploads/2023/11/e.jpg
+[404] http://localhost:1313/wp-content/uploads/2023/11/e.jpg (at 82:5486) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2023/11/e.jpg --> http://localhost:1313/wp-content/uploads/2023/11/e.jpg
+
+Errors in /site/2024/04/25/video-routing-for-dave-cave-studio/index.html
+[404] http://localhost:1313/wp-content/uploads/2024/04/studio-video-routing.drawio.png (at 34:855) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2024/04/studio-video-routing.drawio.png --> http://localhost:1313/wp-content/uploads/2024/04/studio-video-routing.drawio.png
+[404] http://localhost:1313/wp-content/uploads/2024/04/studio-video-routing.drawio.png (at 34:937) | Rejected status code: 404 Not Found | Remaps: file:///site/wp-content/uploads/2024/04/studio-video-routing.drawio.png --> http://localhost:1313/wp-content/uploads/2024/04/studio-video-routing.drawio.png
+
+Errors in /site/2024/12/22/retrospective-for-2024/index.html
+[ERROR] https://chorltonbikedeliveries.coop/ (at 38:198) | Connection failed. Check network connectivity and firewall settings
+[404] https://davidcraddock.net/my-gaming-setup/ (at 41:207) | Rejected status code: 404 Not Found | Followed 2 redirects. Redirects: https://davidcraddock.net/my-gaming-setup/ --[301]--> https://www.davidcraddock.net/my-gaming-setup/ --[301]--> https://wordswords.github.io/my-gaming-setup/
+
+Errors in /site/end-of-2025-retrospective/index.html
+[ERROR] https://www.ikea.co.uk/ (at 96:510) | Network error: received fatal alert: HandshakeFailure
+
+Errors in /site/life-after-php/index.html
+[ERROR] http://www.pragprog.com/titles/ndphpr/rails-for-php-developers (at 26:2011) | Connection refused - server may be down or port blocked
+
+Errors in /site/life-maintaince/index.html
+[404] https://davidcraddock.net/my-gaming-setup/ (at 34:1739) | Error (cached)
+
+Errors in /site/moved-to-preston/index.html
+[403] https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2fmoved-to-preston%2f&title=Moved%20to%20Preston&summary=Moved%20to%20Preston&source=http%3a%2f%2flocalhost%3a41873%2fmoved-to-preston%2f (at 35:957) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2fmoved-to-preston%2f&title=Moved%20to%20Preston&summary=Moved%20to%20Preston&source=http%3a%2f%2flocalhost%3a41873%2fmoved-to-preston%2f --[302]--> https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%3Fmini%3Dtrue%26url%3Dhttp%253a%252f%252flocalhost%253a41873%252fmoved-to-preston%252f%26title%3DMoved%2520to%2520Preston%26summary%3DMoved%2520to%2520Preston%26source%3Dhttp%253a%252f%252flocalhost%253a41873%252fmoved-to-preston%252f
+
+Errors in /site/my-writing/index.html
+[404] http://localhost:1313/my-writing/Goodreads.com (at 44:52448) | Rejected status code: 404 Not Found | Remaps: file:///site/my-writing/Goodreads.com --> http://localhost:1313/my-writing/Goodreads.com
+
+Errors in /site/posts/frugal-tips-for-the-uk/index.html
+[403] https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2fposts%2ffrugal-tips-for-the-uk%2f&title=Frugal%20tips%20for%20living%20in%20the%20UK&summary=Frugal%20tips%20for%20living%20in%20the%20UK&source=http%3a%2f%2flocalhost%3a41873%2fposts%2ffrugal-tips-for-the-uk%2f (at 106:1037) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2fposts%2ffrugal-tips-for-the-uk%2f&title=Frugal%20tips%20for%20living%20in%20the%20UK&summary=Frugal%20tips%20for%20living%20in%20the%20UK&source=http%3a%2f%2flocalhost%3a41873%2fposts%2ffrugal-tips-for-the-uk%2f --[302]--> https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%3Fmini%3Dtrue%26url%3Dhttp%253a%252f%252flocalhost%253a41873%252fposts%252ffrugal-tips-for-the-uk%252f%26title%3DFrugal%2520tips%2520for%2520living%2520in%2520the%2520UK%26summary%3DFrugal%2520tips%2520for%2520living%2520in%2520the%2520UK%26source%3Dhttp%253a%252f%252flocalhost%253a41873%252fposts%252ffrugal-tips-for-the-uk%252f
+
+Errors in /site/posts/my-calibre-libraries/index.html
+[ERROR] https://annas-archive.org/ (at 126:270) | Connection failed. Check network connectivity and firewall settings
+[401] https://home.davidcraddock.net/comics-inventory.html (at 122:446) | Rejected status code: 401 Unauthorized
+[401] https://home.davidcraddock.net/ebooks-inventory.html (at 122:317) | Rejected status code: 401 Unauthorized
+[429] https://uk.kobobooks.com/products/kobo-libra-h2o (at 132:147) | Rejected status code: 429 Too Many Requests | Followed 4 redirects. Redirects: https://uk.kobobooks.com/products/kobo-libra-h2o --[301]--> https://ereader.kobo.com/en-gb/products/kobo-libra-h2o --[301]--> https://ereader.kobo.com/en-gb/products/kobo-libra-h2o --[301]--> https://ereader.kobo.com/en-gb/products/kobo-libra-h2o --[301]--> https://ereader.kobo.com/en-gb/products/kobo-libra-h2o
+[403] https://www.britannica.com/topic/Renaissance-man (at 122:829) | Rejected status code: 403 Forbidden
+[403] https://www.kobo.com/ (at 129:141) | Rejected status code: 403 Forbidden
+[404] https://www.moondownload.com/] (at 133:242) | Rejected status code: 404 Not Found
+
+Errors in /site/posts/server-updates/index.html
+[ERROR] https://trakt.tv/ (at 38:114) | HTTP/2 protocol error. Server may not support HTTP/2 properly | Followed 1 redirect. Redirects: https://trakt.tv/ --[302]--> https://app.trakt.tv/
+
+Errors in /site/refactoring-blog-setup/index.html
+[403] https://fanlore.org/wiki/GeoCities (at 53:194) | Rejected status code: 403 Forbidden
+
+Errors in /site/security-research/index.html
+[ERROR] https://signal.me/#eu/wMBAjMYf1pZVvDvwtmIogYVIWfNITazJN83decO5mcFaXrilXldJgYaqz9OXK0my (at 63:10) | Cannot find fragment
+[403] https://www.london.ac.uk/study/courses/postgraduate/msc-cyber-security (at 63:541) | Rejected status code: 403 Forbidden
+
+Errors in /site/study-update-July/index.html
+[403] https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2fstudy-update-July%2f&title=July%20Study%20Update&summary=July%20Study%20Update&source=http%3a%2f%2flocalhost%3a41873%2fstudy-update-July%2f (at 29:948) | Rejected status code: 403 Forbidden | Followed 1 redirect. Redirects: https://www.linkedin.com/shareArticle?mini=true&url=http%3a%2f%2flocalhost%3a41873%2fstudy-update-July%2f&title=July%20Study%20Update&summary=July%20Study%20Update&source=http%3a%2f%2flocalhost%3a41873%2fstudy-update-July%2f --[302]--> https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%3Fmini%3Dtrue%26url%3Dhttp%253a%252f%252flocalhost%253a41873%252fstudy-update-July%252f%26title%3DJuly%2520Study%2520Update%26summary%3DJuly%2520Study%2520Update%26source%3Dhttp%253a%252f%252flocalhost%253a41873%252fstudy-update-July%252f
+
+Errors in /site/vibe-coding-ftw/index.html
+[ERROR] https://deepseek.io/ (at 43:383) | SSL certificate not trusted. Use --insecure if site is trusted
